@@ -1,19 +1,30 @@
-<p align="center">
-<img src="https://www.gitskins.com/api/section/hero?username=yasliu&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194259411%3Fu%3D3389b4754a5a2c99125eae6f06bff820e148a8c5%26v%3D4&v=showcase-hero-1" alt="Yasin Islam hero visual" />
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yasliu"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/mix-tape?username=yasliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/mix-tape?username=yasliu&mode=dark&v=2026-11-11" width="100%" alt="Yasin Islam's repositories as a mixtape" />
+</picture></a>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/system-scan?username=yasliu&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194259411%3Fu%3D3389b4754a5a2c99125eae6f06bff820e148a8c5%26v%3D4&v=showcase-system-scan-2" alt="Yasin Islam system-scan visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-about?username=yasliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-about?username=yasliu&mode=dark&v=2026-11-11" width="100%" alt="About Yasin Islam: *intense keyboard clicks*" />
+</picture>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/projects?username=yasliu&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194259411%3Fu%3D3389b4754a5a2c99125eae6f06bff820e148a8c5%26v%3D4&v=showcase-projects-3" alt="Yasin Islam projects visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-list?username=yasliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-list?username=yasliu&mode=dark&v=2026-11-11" width="100%" alt="Yasin Islam's projects by stars" />
+</picture>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/stack?username=yasliu&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194259411%3Fu%3D3389b4754a5a2c99125eae6f06bff820e148a8c5%26v%3D4&v=showcase-stack-4" alt="Yasin Islam stack visual" />
-</p>
+[DoIT](https://github.com/Yasliu/DoIT) · [yasliu.os](https://github.com/Yasliu/yasliu.os) · [vms-backend](https://github.com/Yasliu/vms-backend) · [vms-frontend](https://github.com/Yasliu/vms-frontend) · [mucocheck](https://github.com/Yasliu/mucocheck) · [superstore-profitability-analysis](https://github.com/Yasliu/superstore-profitability-analysis)
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=yasliu&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F194259411%3Fu%3D3389b4754a5a2c99125eae6f06bff820e148a8c5%26v%3D4&v=showcase-heatmap-5" alt="Yasin Islam heatmap visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-stack?username=yasliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-stack?username=yasliu&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, JavaScript, Dart, Rust, Jupyter Notebook, Java" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/tape-log?username=yasliu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/tape-log?username=yasliu&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/yasliu">GitHub</a> · <a href="https://yasliu.com">Website</a> · <a href="https://x.com/YisoIA">X</a>
+
+<sub>Mixtape · tracks are my repos, plays are stars · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yasliu">GitSkins</a></sub>
